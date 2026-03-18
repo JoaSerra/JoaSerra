@@ -1,7 +1,7 @@
 # Hola 👋, soy Joaquin Serra
 <h3 align="center">💻 Estudiante de Ingeniería en Informática</h3>
 
-Estoy terminando mi 3er año de la carrera Ingeniería en informática en la Universidad de Palermo, tengo 28 materias aprobadas con un promedio de 8, durante este tiempo logré incorporar y ampliar varios conceptos sobre la informática y la ciencia de la computación.
+Estoy cursando 4to año de la carrera Ingeniería en informática en la Universidad de Palermo, tengo 32 materias aprobadas con un promedio de 8, durante este tiempo logré incorporar y ampliar varios conceptos sobre la informática y la ciencia de la computación.
 
 Actualmente me encuentro en búsqueda de mi primera experiencia laboral relacionada a la informática y estoy muy dispuesto a aprender y trabajar en equipo para mejorar cada día. 
 
